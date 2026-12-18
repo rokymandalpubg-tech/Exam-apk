@@ -1,0 +1,8 @@
+{
+  "appId": "com.exam.master",
+  "appName": "Exam Master",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
